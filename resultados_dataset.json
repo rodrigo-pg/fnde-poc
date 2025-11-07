@@ -1,0 +1,602 @@
+[
+  {
+    "filename": "pet1.pdf",
+    "extraction": {
+      "document": {
+        "jurisdiction": {
+          "court_name": "2ª Vara Cível da Comarca de Santa Aurora",
+          "court_section": null,
+          "state": "PR"
+        },
+        "case_type": "AÇÃO DE INDENIZAÇÃO POR DANOS MORAIS"
+      },
+      "parties": {
+        "plaintiffs": [
+          {
+            "type": "person",
+            "role": "autor",
+            "name": "CAIO AZEVEDO LIMA",
+            "identifiers": {
+              "cpf": "082.134.547-22",
+              "cnpj": null
+            },
+            "contacts": {
+              "email": "caio.lima@exemplo.com",
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "residential",
+                "full": "Rua das Andorinhas, nº 128, Bairro Jardim das Palmeiras",
+                "city": "Santa Aurora",
+                "state": "PR",
+                "postal_code": "85012-345"
+              }
+            ]
+          }
+        ],
+        "defendants": [
+          {
+            "type": "organization",
+            "role": "ré",
+            "name": "FARMÁCIA SAÚDE PLENA S.A.",
+            "identifiers": {
+              "cpf": null,
+              "cnpj": "12.345.678/0001-90"
+            },
+            "contacts": {
+              "email": null,
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Avenida das Araucárias, nº 409, Centro",
+                "city": "Santa Aurora",
+                "state": "PR",
+                "postal_code": "85000-000"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-11-11T08:38:22.628131",
+    "success": true
+  },
+  {
+    "filename": "pet10.pdf",
+    "extraction": {
+      "document": {
+        "jurisdiction": {
+          "court_name": "Tribunal de Justiça do Estado da Bahia",
+          "court_section": "Vara Cível",
+          "state": "BA"
+        },
+        "case_type": "AÇÃO REVISIONAL CUMULADA COM DESCONTO INDEVIDO E DANO MORAL"
+      },
+      "parties": {
+        "plaintiffs": [
+          {
+            "type": "person",
+            "role": "autor",
+            "name": "ANTÔNIO LUIZ FERREIRA",
+            "identifiers": {
+              "cpf": "128.456.789-09",
+              "cnpj": null
+            },
+            "contacts": {
+              "email": "antonio.ferreira@exemplo.com.br",
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "residential",
+                "full": "Rua das Mangabeiras, nº 214, apto. 203, Pituba, Salvador/BA",
+                "city": "Salvador",
+                "state": "BA",
+                "postal_code": "41810-712"
+              }
+            ]
+          }
+        ],
+        "defendants": [
+          {
+            "type": "organization",
+            "role": "ré",
+            "name": "FINANÇABRAS S/A – CRÉDITO, FINANCIAMENTO E INVESTIMENTOS",
+            "identifiers": {
+              "cpf": null,
+              "cnpj": "12.345.678/0001-90"
+            },
+            "contacts": {
+              "email": null,
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Alameda das Acácias, nº 1200, Jardim América, São Paulo/SP",
+                "city": "São Paulo",
+                "state": "SP",
+                "postal_code": "01435-000"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-11-11T08:38:24.307141",
+    "success": true
+  },
+  {
+    "filename": "pet2.pdf",
+    "extraction": {
+      "document": {
+        "jurisdiction": {
+          "court_name": "5ª Vara Federal da Seção Judiciária de Serra Clara/SP",
+          "court_section": null,
+          "state": "SP"
+        },
+        "case_type": "AÇÃO DE OBRIGAÇÃO DE FAZER COM PEDIDO DE TUTELA DE URGÊNCIA"
+      },
+      "parties": {
+        "plaintiffs": [
+          {
+            "type": "person",
+            "role": "autor",
+            "name": "Elisa Fontes Moura",
+            "identifiers": {
+              "cpf": "137.904.526-81",
+              "cnpj": null
+            },
+            "contacts": {
+              "email": null,
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "residential",
+                "full": "Rua das Sucupiras, nº 210, Bairro Vila Esperança, Serra Clara/SP",
+                "city": "Serra Clara",
+                "state": "SP",
+                "postal_code": "01472-308"
+              }
+            ]
+          }
+        ],
+        "defendants": [
+          {
+            "type": "organization",
+            "role": "ré",
+            "name": "INSTITUTO NACIONAL DO SEGURO SOCIAL – INSS",
+            "identifiers": {
+              "cpf": null,
+              "cnpj": null
+            },
+            "contacts": {
+              "email": null,
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Unidade Centro – Av. das Acácias, nº 900, Centro, Serra Clara/SP",
+                "city": "Serra Clara",
+                "state": "SP",
+                "postal_code": "01320-110"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-11-11T08:38:43.207824",
+    "success": true
+  },
+  {
+    "filename": "pet3.pdf",
+    "error": "'str' object has no attribute 'model_dump'",
+    "timestamp": "2025-11-11T08:39:09.480240",
+    "success": false
+  },
+  {
+    "filename": "pet4.pdf",
+    "extraction": {
+      "document": {
+        "jurisdiction": {
+          "court_name": "Tribunal de Justiça do Estado do Rio de Janeiro",
+          "court_section": "4ª Vara Cível",
+          "state": "RJ"
+        },
+        "case_type": "AÇÃO DE OBRIGAÇÃO DE FAZER COM TUTELA DE URGÊNCIA E DANOS MORAIS"
+      },
+      "parties": {
+        "plaintiffs": [
+          {
+            "type": "person",
+            "role": "autor",
+            "name": "Edna Barbosa Pimentel",
+            "identifiers": {
+              "cpf": "092.517.634-09",
+              "cnpj": null
+            },
+            "contacts": {
+              "email": null,
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "residential",
+                "full": "Rua dos Jacarandás, nº 85, apto. 202, Bairro Jardim Farol, Vila Atlântica/RJ",
+                "city": "Vila Atlântica",
+                "state": "RJ",
+                "postal_code": "24455-120"
+              },
+              {
+                "type": "residential",
+                "full": "Avenida Prefeito Dario Nogueira, nº 108, Bairro São Bento, Vila Atlântica/RJ",
+                "city": "Vila Atlântica",
+                "state": "RJ",
+                "postal_code": "24780-915"
+              }
+            ]
+          }
+        ],
+        "defendants": [
+          {
+            "type": "organization",
+            "role": "ré",
+            "name": "Energia Fluminense S.A.",
+            "identifiers": {
+              "cpf": null,
+              "cnpj": "14.234.567/0001-89"
+            },
+            "contacts": {
+              "email": null,
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Avenida Marechal Câmara, nº 120, Centro, Rio de Janeiro/RJ",
+                "city": "Rio de Janeiro",
+                "state": "RJ",
+                "postal_code": "20020-080"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-11-11T08:39:32.439687",
+    "success": true
+  },
+  {
+    "filename": "pet5.pdf",
+    "error": "'str' object has no attribute 'model_dump'",
+    "timestamp": "2025-11-11T08:39:55.347350",
+    "success": false
+  },
+  {
+    "filename": "pet6.pdf",
+    "extraction": {
+      "document": {
+        "jurisdiction": {
+          "court_name": "Tribunal de Justiça do Estado do Rio de Janeiro",
+          "court_section": "2ª Vara Cível",
+          "state": "RJ"
+        },
+        "case_type": "AÇÃO DE OBRIGAÇÃO DE FAZER C/C INDENIZAÇÃO POR DANOS MORAIS"
+      },
+      "parties": {
+        "plaintiffs": [
+          {
+            "type": "person",
+            "role": "autor",
+            "name": "Jorge da Silva",
+            "identifiers": {
+              "cpf": "123.456.789-00",
+              "cnpj": null
+            },
+            "contacts": {
+              "email": "jorge.silva@email.com",
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "residential",
+                "full": "Rua das Laranjeiras, nº 215, Bairro Parque Hotel, Araruama/RJ",
+                "city": "Araruama",
+                "state": "RJ",
+                "postal_code": "28970-000"
+              }
+            ]
+          }
+        ],
+        "defendants": [
+          {
+            "type": "organization",
+            "role": "ré",
+            "name": "Electrolux do Brasil S.A.",
+            "identifiers": {
+              "cpf": null,
+              "cnpj": "76.487.032/0001-20"
+            },
+            "contacts": {
+              "email": null,
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Rua Ministro Gabriel Passos, nº 360, Boa Vista, Curitiba/PR",
+                "city": "Curitiba",
+                "state": "PR",
+                "postal_code": "82590-300"
+              }
+            ]
+          },
+          {
+            "type": "organization",
+            "role": "ré",
+            "name": "Novolare Comércio de Eletrodomésticos Ltda.",
+            "identifiers": {
+              "cpf": null,
+              "cnpj": "09.210.341/0001-22"
+            },
+            "contacts": {
+              "email": null,
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Avenida John Kennedy, nº 84, Centro, Araruama/RJ",
+                "city": "Araruama",
+                "state": "RJ",
+                "postal_code": "28970-000"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-11-11T08:40:16.263182",
+    "success": true
+  },
+  {
+    "filename": "pet7.pdf",
+    "extraction": {
+      "document": {
+        "jurisdiction": {
+          "court_name": "Tribunal de Justiça do Estado de São Paulo",
+          "court_section": "VARA CÍVEL",
+          "state": "SP"
+        },
+        "case_type": "AÇÃO DE INDENIZAÇÃO POR DANOS MATERIAIS E MORAIS"
+      },
+      "parties": {
+        "plaintiffs": [
+          {
+            "type": "person",
+            "role": "autor",
+            "name": "Gabriel Nogueira da Costa",
+            "identifiers": {
+              "cpf": "123.456.789-10",
+              "cnpj": null
+            },
+            "contacts": {
+              "email": "gabriel.costa@exemplo.com.br",
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "residential",
+                "full": "Rua das Palmeiras, nº 1287, apto. 502, Bairro Santa Cecília",
+                "city": "Belo Horizonte",
+                "state": "MG",
+                "postal_code": "30130-003"
+              }
+            ]
+          }
+        ],
+        "defendants": [
+          {
+            "type": "organization",
+            "role": "ré",
+            "name": "BANCO ATLÂNTICO S.A.",
+            "identifiers": {
+              "cpf": null,
+              "cnpj": "12.345.678/0001-90"
+            },
+            "contacts": null,
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Esplanada Bancária, Quadra 10, Bloco A",
+                "city": "Capital",
+                "state": "DF",
+                "postal_code": "70000-010"
+              }
+            ]
+          },
+          {
+            "type": "organization",
+            "role": "ré",
+            "name": "BANCO CONTINENTAL S.A.",
+            "identifiers": {
+              "cpf": null,
+              "cnpj": "98.765.432/0001-09"
+            },
+            "contacts": null,
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Alameda Financeira, 250, Centro",
+                "city": "Capital",
+                "state": "DF",
+                "postal_code": "70010-020"
+              },
+              {
+                "type": "branch",
+                "full": "Av. Central, 1000, Bairro Jardim das Araucárias",
+                "city": "Nova Esperança",
+                "state": "SP",
+                "postal_code": "08900-000"
+              }
+            ]
+          },
+          {
+            "type": "organization",
+            "role": "ré",
+            "name": "FINPAY INSTITUIÇÃO DE PAGAMENTO S.A.",
+            "identifiers": {
+              "cpf": null,
+              "cnpj": "21.210.210/0001-00"
+            },
+            "contacts": null,
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Rua Jacarandá, 39, Pinheiros",
+                "city": "São Paulo",
+                "state": "SP",
+                "postal_code": "05419-001"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-11-11T08:40:37.657427",
+    "success": true
+  },
+  {
+    "filename": "pet8.pdf",
+    "extraction": {
+      "document": {
+        "jurisdiction": {
+          "court_name": "Tribunal de Justiça do Estado do Ceará",
+          "court_section": "__ Vara Cível",
+          "state": "CE"
+        },
+        "case_type": "AÇÃO DE RESCISÃO CONTRATUAL C/C REPETIÇÃO DE INDÉBITO E INDENIZAÇÃO POR DANOS MORAIS"
+      },
+      "parties": {
+        "plaintiffs": [
+          {
+            "type": "person",
+            "role": "autor",
+            "name": "MARIA HELENA SOARES",
+            "identifiers": {
+              "cpf": "123.456.789-10",
+              "cnpj": null
+            },
+            "contacts": {
+              "email": "maria.helena.soares@exemplo.com",
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "residential",
+                "full": "Rua Joaquim Nabuco, nº 842, apto. 301, Meireles",
+                "city": "Fortaleza",
+                "state": "CE",
+                "postal_code": "60125-120"
+              }
+            ]
+          }
+        ],
+        "defendants": [
+          {
+            "type": "organization",
+            "role": "ré",
+            "name": "ÓTICA VISÃO PRIME LTDA.",
+            "identifiers": {
+              "cpf": null,
+              "cnpj": "12.345.678/0001-95"
+            },
+            "contacts": null,
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Av. Santos Dumont, nº 2100, Loja 05, Aldeota",
+                "city": "Fortaleza",
+                "state": "CE",
+                "postal_code": "60150-161"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-11-11T08:40:56.234193",
+    "success": true
+  },
+  {
+    "filename": "pet9.pdf",
+    "extraction": {
+      "document": {
+        "jurisdiction": {
+          "court_name": "Tribunal de Justiça do Estado de São Paulo",
+          "court_section": "Vara Cível",
+          "state": "SP"
+        },
+        "case_type": "AÇÃO DE DEVOLUÇÃO DE QUANTIA PAGA C/C DANOS MORAIS"
+      },
+      "parties": {
+        "plaintiffs": [
+          {
+            "type": "person",
+            "role": "autor",
+            "name": "JOÃO VICTOR MARTINS",
+            "identifiers": {
+              "cpf": "104.589.367-22",
+              "cnpj": null
+            },
+            "contacts": {
+              "email": "joao.martins@exemplo.com",
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "residential",
+                "full": "Rua Heitor Penteado, nº 933, apto. 42, Sumarezinho, São Paulo/SP",
+                "city": "São Paulo",
+                "state": "SP",
+                "postal_code": "05437-001"
+              }
+            ]
+          }
+        ],
+        "defendants": [
+          {
+            "type": "person",
+            "role": "ré",
+            "name": "Dra. LARISSA MONTEIRO ALVES",
+            "identifiers": {
+              "cpf": "321.654.987-00",
+              "cnpj": null
+            },
+            "contacts": {
+              "email": "dra.larissa@clinicavivasmile.com",
+              "phone": null
+            },
+            "addresses": [
+              {
+                "type": "headquarters",
+                "full": "Avenida Paulista, nº 1578, conj. 1203, Bela Vista, São Paulo/SP",
+                "city": "São Paulo",
+                "state": "SP",
+                "postal_code": "01310-200"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-11-11T08:41:15.022397",
+    "success": true
+  }
+]
